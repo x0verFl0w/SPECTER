@@ -1,0 +1,16 @@
+# Core (required)
+anthropic>=0.40.0
+requests>=2.31.0
+urllib3>=2.0.0
+
+# Captcha: image OCR (install both or neither)
+pytesseract>=0.3.10
+Pillow>=10.0.0
+
+# Captcha: browser screenshots for complex captchas
+# playwright>=1.40.0
+# After install run: playwright install chromium
+
+# Subdomain enumeration (external tools — install separately if needed)
+# subfinder: https://github.com/projectdiscovery/subfinder
+# amass:     https://github.com/owasp-amass/amass
